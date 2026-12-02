@@ -1,0 +1,63 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "$id": "https://school-os.example/schemas/website-feed/szakkorok/1.0.json",
+    "title": "GET /szakkorok.json 1.0: the activities a website section publishes",
+    "description": "The public export of the Programs module (docs/sos/WEBSITE-FEED.md): no login, cacheable for 5 minutes. Every object is closed (additionalProperties: false): this is the allowlist, a new field is a new version. An empty value is null, never ''. Ids are public HMAC ids (16 hex digits), stable and not revealing the internal one.",
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["tanev", "allapot", "frissitve", "tevekenysegek"],
+    "properties": {
+        "tanev": {"description": "The current school year in full form.", "type": "string", "pattern": "^[0-9]{4}/[0-9]{4}$"},
+        "allapot": {"description": "publikalva: a programme is published; feltoltes_alatt: none is (the list is empty).", "enum": ["publikalva", "feltoltes_alatt"]},
+        "frissitve": {"description": "The time of the publication (ISO 8601, the school's time zone); null without one.", "type": ["string", "null"], "format": "date-time"},
+        "tevekenysegek": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["id", "nev", "jelleg", "munkakozosseg", "kulsos", "evfolyamok", "celcsoport", "terem", "vezetok", "alkalmak", "idopont", "csatlakozas", "bemutato"],
+                "properties": {
+                    "id": {"type": "string", "pattern": "^[0-9a-f]{16}$"},
+                    "nev": {"type": "string", "minLength": 1},
+                    "jelleg": {"description": "A public kind of the activity (an internal kind never goes out).", "type": "string", "minLength": 1},
+                    "munkakozosseg": {"type": ["string", "null"]},
+                    "kulsos": {"description": "An outside leader leads it.", "type": "boolean"},
+                    "evfolyamok": {"type": "array", "items": {"type": "integer", "minimum": 5, "maximum": 12}},
+                    "celcsoport": {"type": ["string", "null"]},
+                    "terem": {"description": "The room's name.", "type": ["string", "null"]},
+                    "vezetok": {
+                        "description": "The owners only (no helper); a staff member's e-mail only when it is a school address.",
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "additionalProperties": false,
+                            "required": ["nev", "email"],
+                            "properties": {
+                                "nev": {"type": "string"},
+                                "email": {"type": ["string", "null"]}
+                            }
+                        }
+                    },
+                    "alkalmak": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "additionalProperties": false,
+                            "required": ["csoport", "napok", "ido", "hely", "het"],
+                            "properties": {
+                                "csoport": {"type": "null"},
+                                "napok": {"type": "array", "items": {"type": "string"}},
+                                "ido": {"type": ["string", "null"]},
+                                "hely": {"description": "A place outside the school.", "type": ["string", "null"]},
+                                "het": {"enum": ["A", "B", null]}
+                            }
+                        }
+                    },
+                    "idopont": {"description": "The ready label of the time and the place.", "type": ["string", "null"]},
+                    "csatlakozas": {"type": ["string", "null"]},
+                    "bemutato": {"type": ["string", "null"]}
+                }
+            }
+        }
+    }
+}

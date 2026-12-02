@@ -1,0 +1,18 @@
+{
+    "version": "1.0",
+    "messages": [
+        {
+            "id": "pc-7f3a2b-000412",
+            "occurred_at": "2026-11-30T20:00:00Z",
+            "data": {
+                "device": "minta-mfp-2.emelet",
+                "snapshot": "partial",
+                "unit": "pages",
+                "users": [
+                    {"id": "minta.anna", "print": {"bw": 77, "color": 5}},
+                    {"id": "minta.cecilia", "email": "minta.cecilia@example.org", "print": {"bw": 1204, "color": 0}, "scan": {"total": 31}}
+                ]
+            }
+        }
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "version": "1.0",
+    "generation": 1796025600000,
+    "computed_at": "2026-11-30T08:00:00+01:00",
+    "valid_until": "2026-11-30T09:45:00+01:00",
+    "timezone": "Europe/Budapest",
+    "networks": [
+        {"id": "net-0101", "on": true, "windows": [[465, 585], [1905, 2025]], "until": "2026-11-30T09:45:00+01:00"},
+        {"id": "net-0301", "on": false, "windows": []}
+    ]
+}

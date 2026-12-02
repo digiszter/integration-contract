@@ -1,0 +1,19 @@
+{
+    "version": "1.0",
+    "messages": [
+        {
+            "id": "lan-mw-2026-11-30T08:00:00Z",
+            "occurred_at": "2026-11-30T07:00:00Z",
+            "data": {
+                "complete": true,
+                "networks": [
+                    {"id": "net-0101", "name": "Terem 101", "role": "room", "room": "101", "enabled": true, "windows": [[465, 585], [1905, 2025]], "on_air": true, "applied_generation": 1796000000000},
+                    {"id": "net-0102", "name": "Terem 102", "role": "room", "room": "102", "enabled": true, "windows": [[0, 10080]], "on_air": true, "override": {"kind": "temporary", "until": "2026-11-30T12:00:00+01:00"}},
+                    {"id": "net-0201", "name": "Könyvtár", "role": "room", "room": "201", "enabled": false, "windows": [], "on_air": false, "override": {"kind": "durable"}},
+                    {"id": "net-guest", "name": "Vendég", "role": "guest", "enabled": true, "on_air": true},
+                    {"id": "net-staff", "name": "Tanári", "role": "other", "enabled": true, "on_air": true}
+                ]
+            }
+        }
+    ]
+}

@@ -1,0 +1,21 @@
+{
+    "version": "1.0",
+    "messages": [
+        {
+            "id": "dir-5b1c2f0e",
+            "occurred_at": "2026-11-30T05:00:00Z",
+            "data": {
+                "type": "people",
+                "snapshot": "partial",
+                "people": [
+                    {"id": "u-7d4c9a10-3e55-4b8e-9a51-2f0c6b1d8e01", "family_name": "Minta", "given_name": "Cecília", "group": "10.B"}
+                ]
+            }
+        },
+        {
+            "id": "0f8e6a2c-91d4-4e1b-b7c3-5a2d9e4f1b60",
+            "occurred_at": "2026-11-30T06:55:10Z",
+            "data": {"type": "event", "person": "u-7d4c9a10-3e55-4b8e-9a51-2f0c6b1d8e01", "door": "lobby-east/r1", "door_name": "Keleti bejárat", "point": "entry_only", "direction": "in"}
+        }
+    ]
+}

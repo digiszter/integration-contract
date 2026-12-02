@@ -1,0 +1,11 @@
+school-os/integration-contract: the integration contract of School OS
+
+Source. This component is developed in the School OS repository: the contract page and the core functions' schemas
+and examples. A release repository of it is a one-way, automatic export (tools/package-export/export.php in the School
+OS repository): one commit per released version, whose message names the source commit and tree. Nothing is developed
+in a release repository and nothing is merged back from it; a change goes into the School OS repository and reaches
+the component with its next released version.
+
+Licence. A public contract is the stable, versioned interface an adapter is built against, not a public licence: the
+licence is the School OS project's (proprietary until the School OS project decides otherwise). Using, copying or
+distributing the component needs that licence or the School OS project's permission.

@@ -1,0 +1,17 @@
+{
+    "version": "1.0",
+    "messages": [
+        {
+            "id": "ctl-41c9:obs:000318",
+            "occurred_at": "2026-11-30T06:58:30Z",
+            "data": {
+                "complete": true,
+                "networks": [
+                    {"id": "ap-group:7f3a/wlan-12", "name": "Terem 101", "role": "room", "room": "101", "enabled": false},
+                    {"id": "ap-group:7f3a/wlan-01", "name": "Vendég", "role": "guest"},
+                    {"id": "ap-group:7f3a/wlan-02", "name": "Iroda", "role": "other", "enabled": true}
+                ]
+            }
+        }
+    ]
+}

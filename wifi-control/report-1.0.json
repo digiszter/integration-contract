@@ -1,0 +1,93 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "$id": "https://school-os.example/schemas/integration/v1/core.wifi/report-1.0.json",
+    "title": "core.wifi 1.0: one source's networks at one observation",
+    "description": "The `data` of one message of the D-24 envelope (POST /api/integration/v1/core.wifi/<instance>). The message's `id` is the report's stable id at the source, its `occurred_at` the time of the observation (per network the newer observation wins). Rules the schema cannot say (a network at most once per report, `occurred_at` not in the future, a temporary override with its end and a durable one without): docs/sos/WIFI-CONTROL.md. Unknown keys are ignored, so a minor version may add optional ones; a password never travels here (a key named like one is refused).",
+    "type": "object",
+    "required": ["complete", "networks"],
+    "not": {"$ref": "#/definitions/secret"},
+    "properties": {
+        "complete": {
+            "description": "true: every network of the source (one missing is gone); false: only the networks listed (an acknowledgement of a few).",
+            "type": "boolean"
+        },
+        "networks": {
+            "type": "array",
+            "maxItems": 500,
+            "items": {"$ref": "#/definitions/network"}
+        }
+    },
+    "definitions": {
+        "secret": {
+            "anyOf": [
+                {"required": ["password"]}, {"required": ["passphrase"]}, {"required": ["psk"]},
+                {"required": ["secret"]}, {"required": ["key"]}, {"required": ["x_passphrase"]}
+            ]
+        },
+        "windows": {
+            "description": "The weekly on-windows: [from, to) in minutes from Monday 00:00 in the school's time zone; [] is off all week.",
+            "type": "array",
+            "maxItems": 200,
+            "items": {
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 2,
+                "items": {"type": "integer", "minimum": 0, "maximum": 10080}
+            }
+        },
+        "network": {
+            "type": "object",
+            "required": ["id", "name", "role"],
+            "not": {"$ref": "#/definitions/secret"},
+            "properties": {
+                "id": {
+                    "description": "The network's stable id at the source (the vendor's own id or any name that stays).",
+                    "type": "string",
+                    "pattern": "^[\\x21-\\x7E]{1,64}$"
+                },
+                "name": {
+                    "description": "The network name the users join (1-32 bytes).",
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 32
+                },
+                "role": {
+                    "description": "room: a room's network, the only kind the host plans; guest: the guest network; other: never touched.",
+                    "enum": ["room", "guest", "other"]
+                },
+                "room": {
+                    "description": "A room network's room number as the school's room list has it (only and always on a room network).",
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 20
+                },
+                "enabled": {
+                    "description": "Whether the network is switched on (left out: unknown or not supported, never off).",
+                    "type": "boolean"
+                },
+                "windows": {"$ref": "#/definitions/windows"},
+                "on_air": {
+                    "description": "Whether it is broadcasting now (the on_air capability).",
+                    "type": "boolean"
+                },
+                "applied_generation": {
+                    "description": "The generation of the desired state last applied to it and read back.",
+                    "type": "integer",
+                    "minimum": 1
+                },
+                "override": {
+                    "description": "A local override set where the network is managed: the host leaves the network alone while it holds.",
+                    "type": "object",
+                    "required": ["kind"],
+                    "properties": {
+                        "kind": {"enum": ["temporary", "durable"]},
+                        "until": {"type": "string", "format": "date-time"}
+                    }
+                }
+            },
+            "if": {"properties": {"role": {"const": "room"}}},
+            "then": {"required": ["room"]},
+            "else": {"not": {"required": ["room"]}}
+        }
+    }
+}
