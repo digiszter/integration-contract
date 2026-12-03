@@ -32,6 +32,21 @@ Fejlesztői útmutató (adapter írása, regisztráció, testkit): docs/modules/
   gépi credential csak a kötés példányáé.
 - **Kompatibilitás** (`Compatibility::problems()`): azonos major, az adapter minorja legfeljebb a funkcióé, csak a
   funkció által ismert képesség, a port interfész és az adapter megvalósítja.
+- **Verzióhatárok**: ami külön kompatibilitási határ, annak külön verziója van, és külön változik:
+  - a **funkció** (`MAJOR.MINOR`, a portja `VERSION` állandója és a regisztrációja): ezt szolgálja ki a host, ehhez
+    illeszkedik az adapter (fent, „Kompatibilitás”);
+  - a **protokoll** és a HTTPS-**boríték** (az útvonal `v1`-e, a 3. pont): egy nem kompatibilis változás új útvonal, a régi
+    mellette marad;
+  - a funkció üzeneteinek **JSON-sémái** (`<könyvtár>/schema-<verzió>.json`, több üzenetnél `<név>-<verzió>.json`; a
+    `$id` a protokollt, a funkciót és a verziót nevezi meg): a host által kiszolgált verzió a legújabb kiadott sémáé, és
+    egy séma nem előzi meg a kiszolgálást;
+  - a nyilvános **hírfolyamok** sémái (`website-feed/<hírfolyam>-<verzió>.json`), a funkcióktól függetlenül;
+  - a **csomag** (`school-os/integration-contract`, SemVer) és a formája (az archívum gyökere, a manifest, a
+    `SHA256SUMS`).
+
+  Egy kiadott séma nem változik: egy új, nem kompatibilis verzió új fájl a régi mellett (a csomag alverziója), egy séma
+  elhagyása (a támogatása vége) a csomag főverziója. Egy fogyasztó csak teljesen kiadott verzióra épít: a Release
+  minden fájljával.
 - **Hozzárendelés**: csak a telepítés beállítása választ (`adapters.<modul>.<funkció>.<példány>`): egy példányhoz
   pontosan egy szolgáltató és egy forma. Egy HTTPS kötés titka (`{secret: …}`) csak az ő hitelesítője: más kötés (és ő
   maga kétszer) nem nevezheti meg, ezt a beállítás betöltése elutasítja (két in-process kötés kifelé menő titka közös
