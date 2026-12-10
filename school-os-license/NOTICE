@@ -1,0 +1,38 @@
+School OS licence structure
+
+School OS is proprietary software, all rights reserved by its rights holder, except where a component's own licence
+says otherwise. Its use is licensed by purpose, not by image type. The licences are in Hungarian; their text governs.
+
+- LICENSE.md: the licence structure and scope, the definitions, contributions and the governing law.
+- LICENSE-PRODUCTION.md: School OS Production License (LicenseRef-School-OS-Production), institutional use.
+- LICENSE-DEVELOPMENT.md: School OS Development License (LicenseRef-School-OS-Development), development, testing,
+  integration, CI, demonstration and evaluation.
+
+The production image (ghcr.io/digiszter/school-os) is used under the Production License, the development image
+(ghcr.io/digiszter/school-os-dev) under the Development License; production use needs the Production License
+whichever image or build runs. A component with its own licence files and metadata is governed by those in its own
+scope; each version carries its own licence. The templates, sos-adapter and the vendor adapters are Apache-2.0;
+module-api, module-testkit and integration-contract are to move to Apache-2.0 and until then are proprietary, as their
+own NOTICE and metadata say. Third-party components keep their own licences; the School OS licences do not restrict
+the rights those grant.
+
+
+Digiszter: third-party components under the GNU Lesser General Public License
+
+The application uses the following runtime libraries (composer.lock, `packages`) under the LGPL. They are installed
+unmodified by Composer into vendor/, as separate libraries loaded by the autoloader, and can be replaced by any other
+compatible version (`composer update <package>`). Each one's licence text ships with it in vendor/<package>/.
+
+| Package                | Licence            | Source                                     |
+|------------------------|--------------------|--------------------------------------------|
+| dompdf/dompdf          | LGPL-2.1           | https://github.com/dompdf/dompdf           |
+| dompdf/php-font-lib    | LGPL-2.1-or-later  | https://github.com/dompdf/php-font-lib     |
+| dompdf/php-svg-lib     | LGPL-3.0-or-later  | https://github.com/dompdf/php-svg-lib      |
+| phpmailer/phpmailer    | LGPL-2.1-only      | https://github.com/PHPMailer/PHPMailer     |
+| smalot/pdfparser       | LGPL-3.0           | https://github.com/smalot/pdfparser        |
+
+nette/schema and nette/utils offer a choice of BSD-3-Clause, GPL-2.0-only or GPL-3.0-only; Digiszter uses them under
+BSD-3-Clause.
+
+The locked versions are in composer.lock. tests/SupplyChainContractTest.php keeps this list in step with it: a runtime
+package with an LGPL or GPL licence missing here fails the test.

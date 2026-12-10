@@ -9,6 +9,9 @@ process (a module package) or over HTTPS (an outside middleware), and the JSON s
   …) and examples (`example-*.json`). The schemas are byte for byte the ones the host validates with; a published
   schema never changes, a new version is a new file beside it.
 - `LICENSE`, `NOTICE`: the licence (Apache-2.0) and the copyright notice.
+- `school-os-license/`: the School OS Development License (`LICENSE-DEVELOPMENT.md`), the licence structure it builds
+  on (`LICENSE.md`) and its `NOTICE`, byte for byte as the School OS source and its public development image carry them
+  ([School OS licences](#school-os-licences)).
 - `CHANGELOG.md`: the versions. [SemVer](https://semver.org/): a change that can break an adapter (a removed or
   stricter rule, a new required field, a new major version of a schema) is a new major version; an addition (a new
   function, an optional field, a new minor version of a schema) a minor one; a clarification a patch.
@@ -34,6 +37,17 @@ This component is developed in the School OS repository: the contract page and t
 examples. This repository is a one-way, automatic export with one snapshot per released version, traceable to its
 source. Nothing is developed or merged here; a change goes into the School OS repository and reaches the component with
 its next released version.
+
+## School OS licences
+
+The development image of School OS (`ghcr.io/<owner>/school-os-dev`) is used under the School OS Development License.
+Its text is published here, in `school-os-license/`, so that anyone can read the terms before pulling the image: the
+files are the School OS source's own, copied unchanged by the export, and a licence change reaches this repository with
+the next version. Each version keeps the texts current at its release, so an earlier licence version stays readable
+under the tag that carried it; a School OS release names its licence versions with their sha256 in its signed release
+manifest, and the image holds the same texts in `/usr/share/school-os/licenses/`. These files are the licence of School
+OS, not of this component. The School OS Production License is given to an institution by contract and is not
+published here (the link to it in `LICENSE.md` points to a file outside this repository).
 
 ## Licence
 

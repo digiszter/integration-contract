@@ -4,6 +4,11 @@ The versions of the integration contract. The versioning is [SemVer](https://sem
 adapter is a new major version, an addition a minor one, a clarification a patch (`README.md`); the versions come
 from `tools/package-export/prepare.sh`, never written by hand.
 
+## 1.1.3 (2026-12-10)
+<!-- release-inputs: sha256:3b7aa1342609364ad22d59238c23aadab926b973ba4bdd1d7060ab21cf305823 -->
+
+- docs(packages): point to the public text of the School OS development licence
+
 ## 1.1.2 (2026-12-10)
 <!-- release-inputs: sha256:0695a2f5f2dc17631ef1b5eb3e273507cd855dd4a240413faf925a4df9c919f3 -->
 
