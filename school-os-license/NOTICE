@@ -1,7 +1,8 @@
 School OS licence structure
 
 School OS is proprietary software, all rights reserved by its rights holder, except where a component's own licence
-says otherwise. Its use is licensed by purpose, not by image type. The licences are in Hungarian; their text governs.
+says otherwise. Its use is licensed by purpose, not by image type. The licences are in Hungarian, each followed by an
+English translation for information; the Hungarian text governs.
 
 - LICENSE.md: the licence structure and scope, the definitions, contributions and the governing law.
 - LICENSE-PRODUCTION.md: School OS Production License (LicenseRef-School-OS-Production), institutional use.
@@ -11,10 +12,10 @@ says otherwise. Its use is licensed by purpose, not by image type. The licences 
 The production image (ghcr.io/digiszter/school-os) is used under the Production License, the development image
 (ghcr.io/digiszter/school-os-dev) under the Development License; production use needs the Production License
 whichever image or build runs. A component with its own licence files and metadata is governed by those in its own
-scope; each version carries its own licence. The templates, sos-adapter and the vendor adapters are Apache-2.0;
-module-api, module-testkit and integration-contract are to move to Apache-2.0 and until then are proprietary, as their
-own NOTICE and metadata say. Third-party components keep their own licences; the School OS licences do not restrict
-the rights those grant.
+scope; each version carries its own licence. The templates, sos-adapter and the vendor adapters are Apache-2.0, and
+so are module-api from 2.4.2, module-testkit from 2.3.3 and integration-contract from 1.1.2 (earlier versions keep the
+licence they were released under). Technical access (a download, registry access) grants no right of production use.
+Third-party components keep their own licences; the School OS licences do not restrict the rights those grant.
 
 
 Digiszter: third-party components under the GNU Lesser General Public License
