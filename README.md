@@ -9,10 +9,11 @@ process (a module package) or over HTTPS (an outside middleware), and the JSON s
   …) and examples (`example-*.json`). The schemas are byte for byte the ones the host validates with; a published
   schema never changes, a new version is a new file beside it.
 - `LICENSE`, `NOTICE`: the licence (Apache-2.0) and the copyright notice.
-- `school-os-license/`: the School OS Development License (`LICENSE-DEVELOPMENT.md`), the licence structure it builds
-  on (`LICENSE.md`) and its `NOTICE`, byte for byte as the School OS source and its public development image carry them
-  ([School OS licences](#school-os-licences)); in `school-os-license/supplements/`, a published School OS release's
-  supplement to its images' third-party notices (`<version>.md`).
+- `school-os-license/`: the School OS licences, the Development License (`LICENSE-DEVELOPMENT.md`) and the Production
+  License (`LICENSE-PRODUCTION.md`), with the licence structure they build on (`LICENSE.md`) and the `NOTICE`, byte for
+  byte as the School OS source carries them ([School OS licences](#school-os-licences)); in
+  `school-os-license/supplements/`, a published School OS release's supplement to its images' third-party notices
+  (`<version>.md`).
 - `CHANGELOG.md`: the versions. [SemVer](https://semver.org/): a change that can break an adapter (a removed or
   stricter rule, a new required field, a new major version of a schema) is a new major version; an addition (a new
   function, an optional field, a new minor version of a schema) a minor one; a clarification a patch.
@@ -41,14 +42,16 @@ its next released version.
 
 ## School OS licences
 
-The development image of School OS (`ghcr.io/<owner>/school-os-dev`) is used under the School OS Development License.
-Its text is published here, in `school-os-license/`, so that anyone can read the terms before pulling the image: the
-files are the School OS source's own, copied unchanged by the export, and a licence change reaches this repository with
-the next version. Each version keeps the texts current at its release, so an earlier licence version stays readable
-under the tag that carried it; a School OS release names its licence versions with their sha256 in its signed release
-manifest, and the image holds the same texts in `/usr/share/school-os/licenses/`. These files are the licence of School
-OS, not of this component. The School OS Production License is given to an institution by contract and is not
-published here (the link to it in `LICENSE.md` points to a file outside this repository).
+The School OS licences are published here, in `school-os-license/`, so that anyone can read them before pulling an image
+or installing School OS: the Development License (`LICENSE-DEVELOPMENT.md`), under which School OS, its development
+image (`ghcr.io/<owner>/school-os-dev`) included, is used for development, testing and evaluation; the Production
+License (`LICENSE-PRODUCTION.md`), under which an institution runs School OS in production, granted by a contract with
+the rights holder (reading or downloading it grants no right); and the licence structure they build on (`LICENSE.md`)
+with the `NOTICE`. The files are the School OS source's own, copied unchanged by the export, and a licence change
+reaches this repository with the next version. Each version keeps the texts current at its release, so an earlier
+licence version stays readable under the tag that carried it; a School OS release names its licence versions with their
+sha256 in its signed release manifest, and each image holds its own licence, the licence structure and the `NOTICE` in
+`/usr/share/school-os/licenses/`. These files are the licence of School OS, not of this component.
 
 A published release is never changed. If its images lack a third-party notice, the missing text is published here
 afterwards, in `school-os-license/supplements/<version>.md`, naming the images by digest; the next release's images
