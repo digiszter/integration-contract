@@ -3,8 +3,8 @@
 | | |
 |---|---|
 | Azonosító | `LicenseRef-School-OS-Production` |
-| Verzió | 1.2 |
-| Dátum | 2026-12-16 |
+| Verzió | 1.3 |
+| Dátum | 2026-12-17 |
 | Jogtulajdonos (licencadó) | Frank Tamás |
 | Irányadó jog és nyelv | magyar |
 
@@ -37,8 +37,8 @@ kötelezettségekért a Szerződő fél és az Intézmény hogyan felel.
 licencet a Szerződés megkötésével fogadja el; ha az Intézmény nem maga a Szerződő fél, a School OS e licenc szerinti
 használatával fogadja el.
 
-2.2. A School OS technikai letöltése vagy elérése (a production image letöltése, a development image névtelen
-letöltése, egy forráscsomag vagy egy registry-hozzáférés) nem minősül e licenc elfogadásának, és e licenc szerinti
+2.2. A School OS technikai letöltése vagy elérése (egy image névtelen letöltése, egy
+forráscsomag vagy egy registry-hozzáférés) nem minősül e licenc elfogadásának, és e licenc szerinti
 jogot nem keletkeztet ([`LICENSE.md`](LICENSE.md) 9. pont).
 
 2.3. A School OS-ben nincs alkalmazásszintű licencelfogadó képernyő; a licenc elfogadása és betartása nem függ
@@ -197,8 +197,8 @@ of interpretation, the Hungarian text governs (section 12).*
 | | |
 |---|---|
 | Identifier | `LicenseRef-School-OS-Production` |
-| Version | 1.2 |
-| Date | 2026-12-16 |
+| Version | 1.3 |
+| Date | 2026-12-17 |
 | Rights holder (licensor) | Frank Tamás |
 | Governing law and language | Hungarian |
 
@@ -230,8 +230,8 @@ the Contracting Party and the Institution are liable for the obligations under t
 the Contract. The Contracting Party accepts this licence by concluding the Contract; if the Institution is not itself the
 Contracting Party, it accepts it by using School OS under this licence.
 
-2.2. Technically downloading or accessing School OS (downloading the production image, the anonymous download of the
-development image, a source package or registry access) does not constitute acceptance of this licence and creates no
+2.2. Technically downloading or accessing School OS (the anonymous download of an image, a source
+package or registry access) does not constitute acceptance of this licence and creates no
 right under this licence (section 9 of [`LICENSE.md`](LICENSE.md)).
 
 2.3. School OS has no application-level licence acceptance screen; acceptance of and compliance with the licence do

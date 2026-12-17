@@ -4,6 +4,11 @@ The versions of the integration contract. The versioning is [SemVer](https://sem
 adapter is a new major version, an addition a minor one, a clarification a patch (`README.md`); the versions come
 from `tools/package-export/prepare.sh`, never written by hand.
 
+## 1.1.8 (2026-12-17)
+<!-- release-inputs: sha256:4f027a71ebb1c2305c531fa937f0e12d8a13f14e2d6462d26ae66b2ff8ada4b1 -->
+
+- docs(license): licence 1.3 without source paths and with both public images
+
 ## 1.1.7 (2026-12-17)
 <!-- release-inputs: sha256:cde9a7f45d6b9f5f14b89d947dfbc3b74079dc3582f48c92dec16518f749fd3e -->
 

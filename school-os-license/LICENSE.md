@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| Verzió | 1.2 |
-| Dátum | 2026-12-16 |
+| Verzió | 1.3 |
+| Dátum | 2026-12-17 |
 | Jogtulajdonos | Frank Tamás |
 | Irányadó jog és nyelv | magyar |
 
@@ -74,17 +74,16 @@ Egy külön licencű komponens saját licencfájlja (`LICENSE`, `NOTICE`) és li
 `license` mezője) a komponens hatókörében felülírja a School OS 4. pont szerinti általános jogfenntartását. Ez akkor is
 így van, ha a komponens a School OS forrásrepójában készül, és onnan exportálódik a saját kiadási repójába.
 
-A `module-api` (`packages/module-api`), a `module-testkit` (`packages/module-testkit`) és az `integration-contract`
-(`docs/sos/integration-contract` és a funkciók szerződései, `docs/sos/INTEGRATION-CONTRACT.md` és `docs/sos/*/*.json`)
-Apache-2.0 licencű: a `module-api` a 2.4.2, a `module-testkit` a 2.3.3, az `integration-contract` az 1.1.2 verziójától
+A `module-api`, a `module-testkit` és az `integration-contract` (a funkciók szerződéseivel együtt) Apache-2.0 licencű: a `module-api` a 2.4.2, a `module-testkit` a 2.3.3, az `integration-contract` az 1.1.2 verziójától
 kezdve, a saját `LICENSE` és `NOTICE` fájlja és licencmetaadata szerint. Ezek a komponensek a School OS forrásrepójában
-készülnek, de nem tartoznak a proprietary részhez. A korábbi verzióikra a kiadásukkor megnevezett licenc vonatkozik.
+készülnek; ott az a tartalom tartozik hozzájuk, amelyet a saját kiadási repójukba exportálnak, és ez nem része a
+proprietary résznek. A korábbi verzióikra a kiadásukkor megnevezett licenc vonatkozik.
 Egy komponens adott verziójára mindig az a licenc vonatkozik, amelyet a saját licencfájlja és metaadata abban a
 verzióban megnevez; egy már kiadott verzió licence utólag nem változik.
 
 Az `integration-contract` kiadásainak `school-os-license/` könyvtára a School OS licencszövegeinek (e dokumentum, a
-Development License és a `NOTICE`) változatlan másolata, hogy a Development License a development image letöltése előtt
-nyilvánosan olvasható legyen. Ezekre a szövegekre nem a komponens Apache-2.0 licence vonatkozik; a School OS
+két terméklicenc és a `NOTICE`) változatlan másolata, hogy a licencek bármely image letöltése előtt nyilvánosan
+olvashatók legyenek. Ezekre a szövegekre nem a komponens Apache-2.0 licence vonatkozik; a School OS
 licencfeltételeit ők maguk határozzák meg.
 
 Egy sablonból (`module-template`, `adapter-template`) átvett Apache-2.0 licencű kódhoz tartozó eredeti szerzői jogi
@@ -149,12 +148,12 @@ módosítását a School OS licencei nem tiltják.
 
 ## 9. A forrás hozzáférhetősége és a technikai hozzáférés
 
-A nyilvános development image szükségszerűen hozzáférhetővé teszi a benne lévő School OS PHP-forrást, a production
+A nyilvános image-ek szükségszerűen hozzáférhetővé teszik a bennük lévő School OS PHP-forrást, a production
 kiadáshoz pedig az Intézmény a saját buildhez szükséges forráscsomagot kapja. A forrás hozzáférhetősége önmagában nem
 ad felhasználási jogot: arra kizárólag a 6. pont szerinti licenc vagy a Jogtulajdonos külön engedélye jogosít.
 
 Ugyanígy a technikai hozzáférés önmagában nem keletkeztet jogot az Éles intézményi működésre, és egy Kiadást sem tesz
-Licencelt kiadássá: így egy Kiadás letöltése (a development image névtelen letöltése is), egy registry- vagy
+Licencelt kiadássá: így egy Kiadás letöltése (egy image névtelen letöltése is), egy registry- vagy
 repóhozzáférés, illetve egy tükrözött, archivált vagy gyorsítótárban tárolt image sem. Ha egy Intézmény technikailag
 olyan Kiadáshoz is hozzáfér, amely számára nem Licencelt kiadás (például a jogosultsági idején túl kiadott Új
 funkcionális kiadáshoz), azt fejlesztésre és értékelésre a Development License szerint használhatja, élesen nem.
@@ -231,8 +230,8 @@ of interpretation, the Hungarian text governs (section 12).*
 
 | | |
 |---|---|
-| Version | 1.2 |
-| Date | 2026-12-16 |
+| Version | 1.3 |
+| Date | 2026-12-17 |
 | Rights holder | Frank Tamás |
 | Governing law and language | Hungarian |
 
@@ -302,18 +301,18 @@ A separately licensed component's own licence files (`LICENSE`, `NOTICE`) and li
 School OS under section 4. This holds even if the component is developed in the School OS source repository and is
 exported from there to its own release repository.
 
-`module-api` (`packages/module-api`), `module-testkit` (`packages/module-testkit`) and `integration-contract`
-(`docs/sos/integration-contract` and the functions' contracts, `docs/sos/INTEGRATION-CONTRACT.md` and
-`docs/sos/*/*.json`) are licensed under Apache-2.0: `module-api` from version 2.4.2, `module-testkit` from version
+`module-api`, `module-testkit` and `integration-contract` (together with the functions' contracts) are licensed under
+Apache-2.0: `module-api` from version 2.4.2, `module-testkit` from version
 2.3.3 and `integration-contract` from version 1.1.2, as their own `LICENSE` and `NOTICE` files and licence metadata
-state. These components are developed in the School OS source repository but do not belong to the proprietary part.
+state. These components are developed in the School OS source repository; there, they comprise the content they export to
+their own release repositories, and this does not belong to the proprietary part.
 Their earlier versions remain under the licence named at their release. A given version of a component is always
 under the licence named by its own licence file and metadata in that version; the licence of a version already
 released does not change afterwards.
 
 The `school-os-license/` directory of the `integration-contract` releases is an unchanged copy of the School OS
-licence texts (this document, the Development License and the `NOTICE`), so that the Development License can be read
-publicly before the development image is downloaded. These texts are not under the component's Apache-2.0 licence;
+licence texts (this document, the two product licences and the `NOTICE`), so that the licences can be read publicly before any
+image is downloaded. These texts are not under the component's Apache-2.0 licence;
 they themselves set out the licence terms of School OS.
 
 The original copyright notices, licences and attributions belonging to Apache-2.0 code taken from a template
@@ -383,12 +382,12 @@ modifying the LGPL components.
 
 #### 9. Availability of the source and technical access
 
-The public development image necessarily makes the School OS PHP source it contains available, and for a production
+The public images necessarily make the School OS PHP source they contain available, and for a production
 release the Institution receives the source package needed for its own build. The availability of the source does not
 in itself grant any right of use: only a licence under section 6 or a separate permission of the Rights Holder does.
 
 Likewise, technical access does not in itself create any right to Productive Institutional Operation and does not
-make a Release a Licensed Release: neither downloading a Release (including the anonymous download of the development
+make a Release a Licensed Release: neither downloading a Release (including the anonymous download of an
 image), nor access to a registry or repository, nor a mirrored, archived or cached image does. If an Institution
 technically also has access to a Release that is not a Licensed Release for it (for example a New Functional Release
 issued after its entitlement period), it may use that Release for development and evaluation under the Development
