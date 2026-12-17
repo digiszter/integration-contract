@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| Verzió | 1.1 |
-| Dátum | 2026-12-11 |
+| Verzió | 1.2 |
+| Dátum | 2026-12-16 |
 | Jogtulajdonos | Frank Tamás |
 | Irányadó jog és nyelv | magyar |
 
@@ -41,7 +41,7 @@ vállalkozó.
 | Erőforrás | Láthatóság | Licenc |
 |---|---|---|
 | `digiszter/school-os` (a hiteles forrásrepó) | privát | proprietary, minden jog fenntartva (4. pont) |
-| `ghcr.io/digiszter/school-os` (production image) | privát | School OS Production License |
+| `ghcr.io/digiszter/school-os` (production image) | nyilvános | School OS Production License |
 | `ghcr.io/digiszter/school-os-dev` (development image) | nyilvános | School OS Development License |
 | `module-api` | nyilvános | Apache-2.0 (a 2.4.2 verziótól, 5. pont) |
 | `module-testkit` | nyilvános | Apache-2.0 (a 2.3.3 verziótól, 5. pont) |
@@ -231,8 +231,8 @@ of interpretation, the Hungarian text governs (section 12).*
 
 | | |
 |---|---|
-| Version | 1.1 |
-| Date | 2026-12-11 |
+| Version | 1.2 |
+| Date | 2026-12-16 |
 | Rights holder | Frank Tamás |
 | Governing law and language | Hungarian |
 
@@ -268,7 +268,7 @@ Tamás, sole trader.
 | Resource | Visibility | Licence |
 |---|---|---|
 | `digiszter/school-os` (the authoritative source repository) | private | proprietary, all rights reserved (section 4) |
-| `ghcr.io/digiszter/school-os` (production image) | private | School OS Production License |
+| `ghcr.io/digiszter/school-os` (production image) | public | School OS Production License |
 | `ghcr.io/digiszter/school-os-dev` (development image) | public | School OS Development License |
 | `module-api` | public | Apache-2.0 (from version 2.4.2, section 5) |
 | `module-testkit` | public | Apache-2.0 (from version 2.3.3, section 5) |

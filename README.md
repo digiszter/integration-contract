@@ -51,7 +51,9 @@ with the `NOTICE`. The files are the School OS source's own, copied unchanged by
 reaches this repository with the next version. Each version keeps the texts current at its release, so an earlier
 licence version stays readable under the tag that carried it; a School OS release names its licence versions with their
 sha256 in its signed release manifest, and each image holds its own licence, the licence structure and the `NOTICE` in
-`/usr/share/school-os/licenses/`. These files are the licence of School OS, not of this component.
+`/usr/share/school-os/licenses/`. These files are the licence of School OS, not of this component. A contract for
+production use is requested from the rights holder, at the contact address on the profile page of the organisation
+that publishes this repository.
 
 A published release is never changed. If its images lack a third-party notice, the missing text is published here
 afterwards, in `school-os-license/supplements/<version>.md`, naming the images by digest; the next release's images

@@ -3,8 +3,8 @@
 | | |
 |---|---|
 | Azonosító | `LicenseRef-School-OS-Development` |
-| Verzió | 1.1 |
-| Dátum | 2026-12-11 |
+| Verzió | 1.2 |
+| Dátum | 2026-12-16 |
 | Jogtulajdonos (licencadó) | Frank Tamás |
 | Irányadó jog és nyelv | magyar |
 
@@ -143,8 +143,8 @@ of interpretation, the Hungarian text governs (section 9).*
 | | |
 |---|---|
 | Identifier | `LicenseRef-School-OS-Development` |
-| Version | 1.1 |
-| Date | 2026-12-11 |
+| Version | 1.2 |
+| Date | 2026-12-16 |
 | Rights holder (licensor) | Frank Tamás |
 | Governing law and language | Hungarian |
 

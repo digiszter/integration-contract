@@ -3,8 +3,8 @@
 | | |
 |---|---|
 | Azonosító | `LicenseRef-School-OS-Production` |
-| Verzió | 1.1 |
-| Dátum | 2026-12-11 |
+| Verzió | 1.2 |
+| Dátum | 2026-12-16 |
 | Jogtulajdonos (licencadó) | Frank Tamás |
 | Irányadó jog és nyelv | magyar |
 
@@ -53,9 +53,10 @@ modulok használatáért külön díj nem jár; a School OS kiadott funkcióit a
 díjazott részekre nem bontja.
 
 3.2. **Időkorlát nélküli használat.** Az Intézmény minden Licencelt kiadást időkorlát nélkül használhat. Ez a jog a 4.
-pont szerinti jogosultság lejárta vagy meg nem újítása után is fennmarad. Egy Kiadás, amely az Intézmény számára nem
-Licencelt kiadás (például a jogosultsági idején túl kiadott Új funkcionális kiadás), akkor sem használható az
-Intézmény Éles intézményi működésében, ha az Intézmény technikailag hozzáfér.
+pont szerinti jogosultság lejárta vagy meg nem újítása, valamint a Szerződés megszűnése vagy lejárta után is fennmarad,
+és csak a 13. pont szerint szűnik meg. Egy Kiadás, amely az Intézmény számára nem Licencelt kiadás (például a
+jogosultsági idején túl kiadott Új funkcionális kiadás), akkor sem használható az Intézmény Éles intézményi működésében,
+ha az Intézmény technikailag hozzáfér.
 
 3.3. **Saját üzemeltetés és módosítás.** Az Intézmény a Licencelt kiadásokat
 - a saját vagy általa választott infrastruktúrán üzemeltetheti;
@@ -169,6 +170,21 @@ módosításaiért, valamint a Megbízottja eljárásáért.
 E licencre a magyar jog az irányadó ([`LICENSE.md`](LICENSE.md) 12. pont). A licenc nyelve a magyar; az alábbi angol
 fordítás tájékoztató jellegű, eltérés vagy értelmezési kérdés esetén a magyar szöveg az irányadó.
 
+## 13. A jogok megszűnése
+
+13.1. A Szerződés megszűnése vagy lejárta nem érinti a megszűnéskor Licencelt kiadásokra vonatkozó, 3. pont szerinti
+jogokat, és azt sem, hogy a Licencelt kiadások Támogatott ágán kiadott Patch-kiadások és Biztonsági frissítések az 5.1.
+pont szerint díjmentesen elérhetők, és Licencelt kiadások. Ugyanez áll arra az intézményre is, amely a Szerződésből
+kikerül: a kikerülésekor számára Licencelt kiadásokra vonatkozó jogai fennmaradnak.
+
+13.2. Az Intézmény Licencelt kiadásokra vonatkozó jogai csak súlyos licencsértés esetén szűnnek meg. Súlyos licencsértés
+a 7.1. pont megsértése. A Jogtulajdonos írásban felszólítja a Szerződő felet és az érintett Intézményt a jogsértés
+megszüntetésére. Ha a jogsértés a felszólítástól számított 30 napon belül nem szűnik meg, a jogsértő Intézmény Licencelt
+kiadásokra vonatkozó jogai megszűnnek; más Intézmény jogait ez nem érinti.
+
+13.3. A jogok megszűnése nem érinti az Intézmény Saját komponenseire vonatkozó jogait, és azokat a jogokat sem,
+amelyeket harmadik személy az Intézmény Saját komponensére jogszerűen szerzett.
+
 ---
 
 ## English translation
@@ -181,8 +197,8 @@ of interpretation, the Hungarian text governs (section 12).*
 | | |
 |---|---|
 | Identifier | `LicenseRef-School-OS-Production` |
-| Version | 1.1 |
-| Date | 2026-12-11 |
+| Version | 1.2 |
+| Date | 2026-12-16 |
 | Rights holder (licensor) | Frank Tamás |
 | Governing law and language | Hungarian |
 
@@ -229,10 +245,11 @@ parents and everyone else concerned. No separate fee is due for the size of the 
 use of individual modules; the Rights Holder does not artificially split the released functions of School OS into
 parts charged per module.
 
-3.2. **Use without time limit.** The Institution may use every Licensed Release without time limit. This right
-survives the expiry or non-renewal of the entitlement under section 4. A Release that is not a Licensed Release for the
-Institution (for example a New Functional Release issued after its entitlement period) may not be used in the
-Institution's Productive Institutional Operation, even if the Institution has technical access to it.
+3.2. **Use without time limit.** The Institution may use every Licensed Release without time limit. This right survives
+the expiry or non-renewal of the entitlement under section 4 and the termination or expiry of the Contract, and ends
+only under section 13. A Release that is not a Licensed Release for the Institution (for example a New Functional
+Release issued after its entitlement period) may not be used in the Institution's Productive Institutional Operation,
+even if the Institution has technical access to it.
 
 3.3. **Own operation and modification.** The Institution may
 - operate the Licensed Releases on its own infrastructure or on infrastructure of its choice;
@@ -347,3 +364,19 @@ and modifications, and for the conduct of its Agent.
 This licence is governed by Hungarian law (section 12 of [`LICENSE.md`](LICENSE.md)). The language of the licence is
 Hungarian; this English translation is for information, and in case of any discrepancy or question of interpretation,
 the Hungarian text governs.
+
+#### 13. Termination of rights
+
+13.1. The termination or expiry of the Contract does not affect the rights under section 3 in the Releases that are
+Licensed Releases at that time, nor the free availability of the Patch Releases and Security Updates issued on the
+Supported Branch of a Licensed Release, which are Licensed Releases too (section 5.1). The same applies to an
+institution that leaves the Contract: its rights in the Releases that were Licensed Releases for it when it left
+survive.
+
+13.2. The Institution's rights in Licensed Releases terminate only in the case of a serious licence breach. A serious
+licence breach is a breach of section 7.1. The Rights Holder calls on the Contracting Party and the Institution
+concerned in writing to end the breach. If the breach does not end within 30 days of the notice, the infringing
+Institution's rights in Licensed Releases terminate; the rights of other Institutions are not affected.
+
+13.3. The termination of rights does not affect the Institution's rights in its Own Components, nor the rights that a
+third party has lawfully acquired in the Institution's Own Component.
