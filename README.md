@@ -9,9 +9,8 @@ process (a module package) or over HTTPS (an outside middleware), and the JSON s
   …) and examples (`example-*.json`). The schemas are byte for byte the ones the host validates with; a published
   schema never changes, a new version is a new file beside it.
 - `LICENSE`, `NOTICE`: the licence (Apache-2.0) and the copyright notice.
-- `school-os-license/`: the School OS licences, the Development License (`LICENSE-DEVELOPMENT.md`) and the Production
-  License (`LICENSE-PRODUCTION.md`), with the licence structure they build on (`LICENSE.md`) and the `NOTICE`, byte for
-  byte as the School OS source carries them ([School OS licences](#school-os-licences)); in
+- `school-os-license/`: the School OS licence (`LICENSE.md`) and the `NOTICE`, byte for byte as the School OS source
+  carries them ([School OS licence](#school-os-licence)); in
   `school-os-license/supplements/`, a published School OS release's supplement to its images' third-party notices
   (`<version>.md`).
 - `CHANGELOG.md`: the versions. [SemVer](https://semver.org/): a change that can break an adapter (a removed or
@@ -40,18 +39,14 @@ examples. This repository is a one-way, automatic export with one snapshot per r
 source. Nothing is developed or merged here; a change goes into the School OS repository and reaches the component with
 its next released version.
 
-## School OS licences
+## School OS licence
 
-The School OS licences are published here, in `school-os-license/`, so that anyone can read them before pulling an image
-or installing School OS: the Development License (`LICENSE-DEVELOPMENT.md`), under which School OS, its development
-image (`ghcr.io/<owner>/school-os-dev`) included, is used for development, testing and evaluation; the Production
-License (`LICENSE-PRODUCTION.md`), under which an institution runs School OS in production, granted by a contract with
-the rights holder (reading or downloading it grants no right); and the licence structure they build on (`LICENSE.md`)
-with the `NOTICE`. The files are the School OS source's own, copied unchanged by the export, and a licence change
-reaches this repository with the next version. Each version keeps the texts current at its release, so an earlier
-licence version stays readable under the tag that carried it; a School OS release names its licence versions with their
-sha256 in its signed release manifest, and each image holds its own licence, the licence structure and the `NOTICE` in
-`/usr/share/school-os/licenses/`. These files are the licence of School OS, not of this component. A contract for
+The School OS licence is published here, in `school-os-license/`, so that anyone can read it before pulling an image or
+installing School OS: `LICENSE.md`, the licence of School OS and of both its images, with the `NOTICE`. The files are
+the School OS source's own, copied unchanged by the export, and a licence change reaches this repository with the next
+version. Each version keeps the texts current at its release, so an earlier licence version stays readable under the
+tag that carried it; a School OS release names its licence version with its sha256 in its signed release manifest, and
+each image holds the licence and the `NOTICE` in `/usr/share/school-os/licenses/`. These files are the licence of School OS, not of this component. A contract for
 production use is requested from the rights holder, at the contact address on the profile page of the organisation
 that publishes this repository.
 
